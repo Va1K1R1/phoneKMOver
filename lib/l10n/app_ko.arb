@@ -1,0 +1,14 @@
+{
+  "@@locale": "ko",
+  "appTitle": "FPS 키매퍼",
+  "settings": "설정",
+  "appearance": "화면 설정",
+  "darkMode": "다크 모드",
+  "mouseSettings": "마우스 설정",
+  "globalMouseSensitivity": "전체 마우스 감도",
+  "hapticFeedback": "진동 피드백",
+  "localization": "현지화",
+  "language": "언어",
+  "developerTools": "개발자 도구",
+  "debugOverlay": "디버그 오버레이"
+}

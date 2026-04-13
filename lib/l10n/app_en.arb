@@ -1,0 +1,14 @@
+{
+  "@@locale": "en",
+  "appTitle": "FPS KeyMapper",
+  "settings": "Settings",
+  "appearance": "Appearance",
+  "darkMode": "Dark Mode",
+  "mouseSettings": "Mouse Settings",
+  "globalMouseSensitivity": "Global Mouse Sensitivity",
+  "hapticFeedback": "Haptic Feedback",
+  "localization": "Localization",
+  "language": "Language",
+  "developerTools": "Developer Tools",
+  "debugOverlay": "Debug Overlay"
+}
