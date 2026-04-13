@@ -1,4 +1,5 @@
 # FPS KeyMapper (v1.0.0)
+게임하다 뽀딱질나서 만든 어플
 
 A powerful Android tool to bridge hardware keyboard/mouse to touch input for mobile gaming.
 
